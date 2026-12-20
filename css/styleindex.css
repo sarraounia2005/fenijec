@@ -266,7 +266,7 @@ body {
         gap: 2px;
         padding: 6px 8px;
         border-radius: 12px;
-        background: #ffffff;
+        background: #39A23C;
         box-shadow: 0 14px 30px rgba(20, 54, 66, 0.22);
         z-index: 3;
     }
@@ -282,6 +282,7 @@ body {
         font-size: 11px;
         white-space: normal;
         text-align: center;
+        color: #ffffff;
     }
 
     .nav-link::after {
