@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FENIJEC</title>
+    <link rel="stylesheet" href="css/styleindex.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#" aria-label="Accueil FENIJEC">
+                <img src="images/cropped-LOGO-FENIJEC.png" alt="Logo FENIJEC">
+                <span>FENIJEC</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Ouvrir le menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-nav" id="main-navigation" aria-label="Navigation principale">
+                <a class="nav-link active" href="#accueil">Accueil</a>
+                <a class="nav-link" href="#activites">Activités</a>
+                <a class="nav-link" href="#bureau-executif">Bureau exécutif &amp; commissions</a>
+                <a class="nav-link nav-contact" href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="accueil" aria-label="Présentation FENIJEC">
+            <div class="hero-slides" aria-hidden="true">
+                <div class="hero-slide active" style="background-image: url('images/leyla.jpg');"></div>
+                <div class="hero-slide" style="background-image: url('images/im2.jpg');"></div>
+                <div class="hero-slide" style="background-image: url('images/im3.jpg');"></div>
+                <div class="hero-slide" style="background-image: url('images/om4.jpg');"></div>
+                <div class="hero-slide" style="background-image: url('images/im5.jpg');"></div>
+                <div class="hero-slide" style="background-image: url('images/im6.jpg');"></div>
+            </div>
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-title">
+                <h1><span id="hero-title-text"></span><span id="hero-title-acronym" class="hero-title-acronym"></span></h1>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/header.js"></script>
+    <script src="js/hero.js"></script>
+</body>
+</html>
