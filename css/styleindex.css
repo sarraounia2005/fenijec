@@ -51,7 +51,7 @@ body {
     gap: 8px;
     padding: 8px;
     border-radius: 10px;
-    background: rgba(255, 255, 255, 0.96);
+    background: #39A23C;
     box-shadow: 0 8px 24px rgba(20, 54, 66, 0.16);
 }
 
@@ -61,7 +61,7 @@ body {
     align-items: center;
     min-height: 42px;
     padding: 10px 13px;
-    color: #263d48;
+    color: #ffffff;
     font-size: 15px;
     font-weight: 700;
     text-decoration: none;
@@ -83,7 +83,7 @@ body {
 
 .nav-link:hover,
 .nav-link.active {
-    color: #bd7d00;
+    color: #ffffff;
 }
 
 .nav-link:hover::after,
@@ -95,7 +95,7 @@ body {
     margin-left: 5px;
     border: 2px solid #d89b22;
     border-radius: 4px;
-    color: #a86f00;
+    color: #ffffff;
     padding-inline: 18px;
 }
 
